@@ -1,4 +1,4 @@
-const CACHE = "wc-fieldtech-v86-estimate-email";
+const CACHE = "wc-fieldtech-v87-sent-estimate";
 const API_BASE = "https://wilbanks-server-production.up.railway.app";
 
 self.addEventListener("install", () => {
